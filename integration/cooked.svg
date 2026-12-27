@@ -1,0 +1,267 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" aria-labelledby="title description">
+  <title id="title">COOKED — public data center records by region</title>
+  <desc id="description">Each outer circle represents a country or territory with at least one record. Lines show how those counts contribute to regional and world totals. Source: Justin Kollar, Atlas of Data Center Politics, Infrastructure Lab, National University of Singapore, https://doi.org/10.5281/zenodo.23645541, adapted by AI Buildout Frontier and grouped by COOKED. 8 October 2026 snapshot. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</desc>
+  <defs>
+    <radialGradient id="halo">
+      <stop stop-color="#fff" stop-opacity=".95"/>
+      <stop offset=".16" stop-color="#eee" stop-opacity=".45"/>
+      <stop offset=".48" stop-color="#bbb" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#999" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="stars" width="182" height="119" patternUnits="userSpaceOnUse" patternTransform="rotate(9)">
+      <path stroke="#aaa" stroke-width="1.4" stroke-linecap="round" d="M23 63h.1 M135 28h.1 M53 85h.1 M71 52h.1 M84 12h.1 M48 21h.1 M144 77h.1 M112 112h.1 M166 19h.1 M99 91h.1 M153 53h.1 M5 4h.1"/>
+      <path stroke="#696969" d="M49 11v2 M115 33v2 M128 106v2 M96 45v2 M174 77v1 M48 48v1 M65 34v1 M73 110v1 M54 105v1 M126 56v2 M21 101v1 M161 90v1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="440" fill="#060606"/>
+  <rect width="800" height="440" fill="url(#stars)" opacity=".58"/>
+  <g fill="none" stroke="#999" opacity=".52" stroke-width=".8">
+    <ellipse cx="408" cy="224" rx="502" ry="174" transform="rotate(-18 408 224)"/>
+    <ellipse cx="408" cy="224" rx="496" ry="169" transform="rotate(-18 408 224)" stroke-dasharray="1 5" stroke-width="2.8"/>
+    <ellipse cx="408" cy="224" rx="496" ry="208" transform="rotate(16 408 224)"/>
+    <ellipse cx="408" cy="224" rx="440" ry="186" transform="rotate(16 408 224)" stroke-dasharray="9 6"/>
+  </g>
+  <path d="M385 226Q248 232 135 154" stroke="#ddd" fill="none" stroke-width="1.5"/>
+  <path d="M385 226Q324 308 225 335" stroke="#ddd" fill="none" stroke-width="1.5"/>
+  <path d="M385 226Q365 170 384 113" stroke="#ddd" fill="none" stroke-width="1.5"/>
+  <path d="M385 226Q498 142 639 144" stroke="#ddd" fill="none" stroke-width="1.5"/>
+  <path d="M385 226Q446 268 469 338" stroke="#ddd" fill="none" stroke-width="1.5"/>
+  <path d="M385 226Q557 227 692 333" stroke="#ddd" fill="none" stroke-width="1.5"/>
+  <g font-family="monospace" font-size="13" fill="#fff" text-anchor="middle">
+    <g transform="translate(135 154)">
+      <title>North America — 4,399 records</title>
+      <circle r="90" fill="url(#halo)" opacity=".63"/>
+      <ellipse rx="106.2" ry="61.2" fill="none" stroke="#999" stroke-dasharray="1 4" transform="rotate(-12)"/>
+      <ellipse rx="92.7" ry="46.8" fill="none" stroke="#555" transform="rotate(-12)"/>
+      <path d="M0 0L16.6 15.8M0 0L-43.3 -2.7M0 0L50.1 -19.6M0 0L-25.6 36.6M0 0L-21.3 -35.0M0 0L65.0 12.1M0 0L-78.1 21.7M0 0L48.3 -48.0M0 0L12.7 50.4M0 0L-73.3 -24.8M0 0L99.2 -17.2M0 0L-72.6 53.5" fill="none" stroke="#bbb" stroke-width=".95" opacity=".84"/>
+      <circle cx="16.6" cy="15.8" r="27.3" fill="url(#halo)"/>
+      <circle cx="16.6" cy="15.8" r="7.2"><title>United States — 4,038</title></circle>
+      <circle cx="-43.3" cy="-2.7" r="20.8" fill="url(#halo)"/>
+      <circle cx="-43.3" cy="-2.7" r="5.5"><title>Canada — 283</title></circle>
+      <circle cx="50.1" cy="-19.6" r="16.6" fill="url(#halo)"/>
+      <circle cx="50.1" cy="-19.6" r="4.4"><title>Mexico — 51</title></circle>
+      <circle cx="-25.6" cy="36.6" r="3.1"><title>Costa Rica — 7</title></circle>
+      <circle cx="-21.3" cy="-35.0" r="2.7"><title>Panama — 4</title></circle>
+      <circle cx="65.0" cy="12.1" r="2.7"><title>Guatemala — 4</title></circle>
+      <circle cx="-78.1" cy="21.7" r="2.5"><title>Curaçao — 3</title></circle>
+      <circle cx="48.3" cy="-48.0" r="2.3"><title>Puerto Rico — 2</title></circle>
+      <circle cx="12.7" cy="50.4" r="2.3"><title>Honduras — 2</title></circle>
+      <circle cx="-73.3" cy="-24.8" r="2.3"><title>Greenland — 2</title></circle>
+      <circle cx="99.2" cy="-17.2" r="2.3"><title>El Salvador — 2</title></circle>
+      <circle cx="-72.6" cy="53.5" r="1.8"><title>Trinidad and Tobago — 1</title></circle>
+      <circle r="19" fill="url(#halo)"/><circle r="8"/><circle r="12" fill="none" stroke="#fff"/>
+      <text y="-79" stroke="#080808" stroke-width="5" paint-order="stroke">NORTH AMERICA  4,399</text>
+    </g>
+    <g transform="translate(225 335)">
+      <title>South America — 283 records</title>
+      <circle r="67" fill="url(#halo)" opacity=".63"/>
+      <ellipse rx="79.1" ry="45.6" fill="none" stroke="#999" stroke-dasharray="1 4" transform="rotate(-12)"/>
+      <ellipse rx="69.0" ry="34.8" fill="none" stroke="#555" transform="rotate(-12)"/>
+      <path d="M0 0L12.6 12.0M0 0L-33.1 -2.1M0 0L38.5 -15.1M0 0L-19.7 28.2M0 0L-16.4 -27.0M0 0L50.2 9.4M0 0L-60.4 16.8M0 0L37.4 -37.1M0 0L9.8 39.0M0 0L-56.8 -19.2M0 0L76.9 -13.3" fill="none" stroke="#bbb" stroke-width=".95" opacity=".84"/>
+      <circle cx="12.6" cy="12.0" r="18.8" fill="url(#halo)"/>
+      <circle cx="12.6" cy="12.0" r="5.0"><title>Brazil — 128</title></circle>
+      <circle cx="-33.1" cy="-2.1" r="16.2" fill="url(#halo)"/>
+      <circle cx="-33.1" cy="-2.1" r="4.3"><title>Chile — 44</title></circle>
+      <circle cx="38.5" cy="-15.1" r="15.6" fill="url(#halo)"/>
+      <circle cx="38.5" cy="-15.1" r="4.1"><title>Colombia — 34</title></circle>
+      <circle cx="-19.7" cy="28.2" r="15.6" fill="url(#halo)"/>
+      <circle cx="-19.7" cy="28.2" r="4.1"><title>Argentina — 34</title></circle>
+      <circle cx="-16.4" cy="-27.0" r="3.6"><title>Peru — 15</title></circle>
+      <circle cx="50.2" cy="9.4" r="3.2"><title>Venezuela — 9</title></circle>
+      <circle cx="-60.4" cy="16.8" r="3.2"><title>Ecuador — 8</title></circle>
+      <circle cx="37.4" cy="-37.1" r="2.8"><title>Paraguay — 5</title></circle>
+      <circle cx="9.8" cy="39.0" r="2.5"><title>Uruguay — 3</title></circle>
+      <circle cx="-56.8" cy="-19.2" r="2.3"><title>Suriname — 2</title></circle>
+      <circle cx="76.9" cy="-13.3" r="1.8"><title>Bolivia — 1</title></circle>
+      <circle r="19" fill="url(#halo)"/><circle r="8"/><circle r="12" fill="none" stroke="#fff"/>
+      <text y="72" stroke="#080808" stroke-width="5" paint-order="stroke">SOUTH AMERICA  283</text>
+    </g>
+    <g transform="translate(384 113)">
+      <title>Europe — 2,426 records</title>
+      <circle r="86" fill="url(#halo)" opacity=".63"/>
+      <ellipse rx="101.5" ry="58.5" fill="none" stroke="#999" stroke-dasharray="1 4" transform="rotate(-12)"/>
+      <ellipse rx="88.6" ry="44.7" fill="none" stroke="#555" transform="rotate(-12)"/>
+      <path d="M0 0L13.9 13.2M0 0L-31.7 -2.0M0 0L34.2 -13.4M0 0L-16.7 23.9M0 0L-13.5 -22.2M0 0L40.4 7.5M0 0L-47.8 13.3M0 0L29.2 -29.0M0 0L7.6 30.1M0 0L-43.5 -14.7M0 0L58.5 -10.1M0 0L-42.5 31.3M0 0L2.2 -36.9M0 0L42.1 22.8M0 0L-66.2 4.7M0 0L55.8 -31.2M0 0L-14.6 42.3M0 0L-36.6 -31.1M0 0L70.7 2.6M0 0L-68.3 28.7M0 0L29.0 -46.0M0 0L27.6 39.3M0 0L-71.8 -11.2M0 0L79.2 -24.0M0 0L-44.4 47.7M0 0L-15.4 -46.7M0 0L69.2 20.7M0 0L-87.8 17.3M0 0L60.1 -47.4M0 0L0.6 53.0M0 0L-62.9 -30.6M0 0L93.5 -8.9M0 0L-75.1 44.8M0 0L16.1 -57.8M0 0L53.1 40.4M0 0L-95.9 -1.0M0 0L88.7 -40.0" fill="none" stroke="#bbb" stroke-width=".95" opacity=".84"/>
+      <circle cx="13.9" cy="13.2" r="22.0" fill="url(#halo)"/>
+      <circle cx="13.9" cy="13.2" r="5.8"><title>United Kingdom — 467</title></circle>
+      <circle cx="-31.7" cy="-2.0" r="21.1" fill="url(#halo)"/>
+      <circle cx="-31.7" cy="-2.0" r="5.6"><title>Germany — 328</title></circle>
+      <circle cx="34.2" cy="-13.4" r="20.8" fill="url(#halo)"/>
+      <circle cx="34.2" cy="-13.4" r="5.5"><title>France — 285</title></circle>
+      <circle cx="-16.7" cy="23.9" r="19.7" fill="url(#halo)"/>
+      <circle cx="-16.7" cy="23.9" r="5.2"><title>Spain — 182</title></circle>
+      <circle cx="-13.5" cy="-22.2" r="19.5" fill="url(#halo)"/>
+      <circle cx="-13.5" cy="-22.2" r="5.1"><title>Netherlands — 171</title></circle>
+      <circle cx="40.4" cy="7.5" r="18.4" fill="url(#halo)"/>
+      <circle cx="40.4" cy="7.5" r="4.8"><title>Finland — 106</title></circle>
+      <circle cx="-47.8" cy="13.3" r="18.2" fill="url(#halo)"/>
+      <circle cx="-47.8" cy="13.3" r="4.8"><title>Norway — 99</title></circle>
+      <circle cx="29.2" cy="-29.0" r="18.2" fill="url(#halo)"/>
+      <circle cx="29.2" cy="-29.0" r="4.8"><title>Italy — 98</title></circle>
+      <circle cx="7.6" cy="30.1" r="17.7" fill="url(#halo)"/>
+      <circle cx="7.6" cy="30.1" r="4.6"><title>Sweden — 80</title></circle>
+      <circle cx="-43.5" cy="-14.7" r="17.2" fill="url(#halo)"/>
+      <circle cx="-43.5" cy="-14.7" r="4.5"><title>Poland — 66</title></circle>
+      <circle cx="58.5" cy="-10.1" r="17.1" fill="url(#halo)"/>
+      <circle cx="58.5" cy="-10.1" r="4.5"><title>Ireland — 63</title></circle>
+      <circle cx="-42.5" cy="31.3" r="16.8" fill="url(#halo)"/>
+      <circle cx="-42.5" cy="31.3" r="4.4"><title>Denmark — 56</title></circle>
+      <circle cx="2.2" cy="-36.9" r="16.7" fill="url(#halo)"/>
+      <circle cx="2.2" cy="-36.9" r="4.4"><title>Russia — 55</title></circle>
+      <circle cx="42.1" cy="22.8" r="16.3" fill="url(#halo)"/>
+      <circle cx="42.1" cy="22.8" r="4.3"><title>Switzerland — 46</title></circle>
+      <circle cx="-66.2" cy="4.7" r="15.9" fill="url(#halo)"/>
+      <circle cx="-66.2" cy="4.7" r="4.2"><title>Czechia — 39</title></circle>
+      <circle cx="55.8" cy="-31.2" r="15.9" fill="url(#halo)"/>
+      <circle cx="55.8" cy="-31.2" r="4.2"><title>Belgium — 39</title></circle>
+      <circle cx="-14.6" cy="42.3" r="15.0" fill="url(#halo)"/>
+      <circle cx="-14.6" cy="42.3" r="3.9"><title>Portugal — 27</title></circle>
+      <circle cx="-36.6" cy="-31.1" r="15.0" fill="url(#halo)"/>
+      <circle cx="-36.6" cy="-31.1" r="3.9"><title>Austria — 27</title></circle>
+      <circle cx="70.7" cy="2.6" r="14.7" fill="url(#halo)"/>
+      <circle cx="70.7" cy="2.6" r="3.9"><title>Bulgaria — 24</title></circle>
+      <circle cx="-68.3" cy="28.7" r="14.5" fill="url(#halo)"/>
+      <circle cx="-68.3" cy="28.7" r="3.8"><title>Greece — 22</title></circle>
+      <circle cx="29.0" cy="-46.0" r="14.2" fill="url(#halo)"/>
+      <circle cx="29.0" cy="-46.0" r="3.7"><title>Croatia — 20</title></circle>
+      <circle cx="27.6" cy="39.3" r="3.6"><title>Luxembourg — 17</title></circle>
+      <circle cx="-71.8" cy="-11.2" r="3.6"><title>Romania — 16</title></circle>
+      <circle cx="79.2" cy="-24.0" r="3.6"><title>Hungary — 16</title></circle>
+      <circle cx="-44.4" cy="47.7" r="3.6"><title>Serbia — 15</title></circle>
+      <circle cx="-15.4" cy="-46.7" r="3.5"><title>Slovakia — 14</title></circle>
+      <circle cx="69.2" cy="20.7" r="3.4"><title>Iceland — 12</title></circle>
+      <circle cx="-87.8" cy="17.3" r="3.3"><title>Latvia — 10</title></circle>
+      <circle cx="60.1" cy="-47.4" r="3.0"><title>Belarus — 6</title></circle>
+      <circle cx="0.6" cy="53.0" r="2.7"><title>Slovenia — 4</title></circle>
+      <circle cx="-62.9" cy="-30.6" r="2.7"><title>Lithuania — 4</title></circle>
+      <circle cx="93.5" cy="-8.9" r="2.7"><title>Isle of Man — 4</title></circle>
+      <circle cx="-75.1" cy="44.8" r="2.5"><title>Estonia — 3</title></circle>
+      <circle cx="16.1" cy="-57.8" r="2.3"><title>Moldova — 2</title></circle>
+      <circle cx="53.1" cy="40.4" r="1.8"><title>Monaco — 1</title></circle>
+      <circle cx="-95.9" cy="-1.0" r="1.8"><title>Gibraltar — 1</title></circle>
+      <circle cx="88.7" cy="-40.0" r="1.8"><title>Faeroe Islands — 1</title></circle>
+      <circle r="19" fill="url(#halo)"/><circle r="8"/><circle r="12" fill="none" stroke="#fff"/>
+      <text y="-76" stroke="#080808" stroke-width="5" paint-order="stroke">EUROPE  2,426</text>
+    </g>
+    <g transform="translate(639 144)">
+      <title>Asia — 2,299 records</title>
+      <circle r="97" fill="url(#halo)" opacity=".63"/>
+      <ellipse rx="114.5" ry="66.0" fill="none" stroke="#999" stroke-dasharray="1 4" transform="rotate(-12)"/>
+      <ellipse rx="99.9" ry="50.4" fill="none" stroke="#555" transform="rotate(-12)"/>
+      <path d="M0 0L15.7 14.9M0 0L-35.6 -2.2M0 0L38.3 -15.0M0 0L-18.7 26.8M0 0L-15.1 -24.9M0 0L45.2 8.4M0 0L-53.4 14.8M0 0L32.6 -32.4M0 0L8.5 33.7M0 0L-48.6 -16.4M0 0L65.3 -11.3M0 0L-47.4 35.0M0 0L2.4 -41.2M0 0L46.9 25.4M0 0L-73.9 5.2M0 0L62.3 -34.8M0 0L-16.3 47.2M0 0L-40.9 -34.7M0 0L78.9 2.9M0 0L-76.2 32.0M0 0L32.4 -51.3M0 0L30.8 43.8M0 0L-80.0 -12.5M0 0L88.3 -26.8M0 0L-49.5 53.2M0 0L-17.2 -52.1M0 0L77.1 23.0M0 0L-97.8 19.3M0 0L66.9 -52.8M0 0L0.7 59.1M0 0L-70.1 -34.1M0 0L104.2 -9.9M0 0L-83.7 49.9M0 0L18.0 -64.4M0 0L59.1 45.0M0 0L-106.8 -1.1M0 0L98.9 -44.6M0 0L-38.1 67.7" fill="none" stroke="#bbb" stroke-width=".95" opacity=".84"/>
+      <circle cx="15.7" cy="14.9" r="23.3" fill="url(#halo)"/>
+      <circle cx="15.7" cy="14.9" r="6.1"><title>China — 770</title></circle>
+      <circle cx="-35.6" cy="-2.2" r="20.8" fill="url(#halo)"/>
+      <circle cx="-35.6" cy="-2.2" r="5.5"><title>India — 286</title></circle>
+      <circle cx="38.3" cy="-15.0" r="19.8" fill="url(#halo)"/>
+      <circle cx="38.3" cy="-15.0" r="5.2"><title>Japan — 193</title></circle>
+      <circle cx="-18.7" cy="26.8" r="19.5" fill="url(#halo)"/>
+      <circle cx="-18.7" cy="26.8" r="5.1"><title>Republic of Korea — 171</title></circle>
+      <circle cx="-15.1" cy="-24.9" r="19.3" fill="url(#halo)"/>
+      <circle cx="-15.1" cy="-24.9" r="5.1"><title>Malaysia — 155</title></circle>
+      <circle cx="45.2" cy="8.4" r="19.2" fill="url(#halo)"/>
+      <circle cx="45.2" cy="8.4" r="5.0"><title>Indonesia — 147</title></circle>
+      <circle cx="-53.4" cy="14.8" r="17.9" fill="url(#halo)"/>
+      <circle cx="-53.4" cy="14.8" r="4.7"><title>Thailand — 89</title></circle>
+      <circle cx="32.6" cy="-32.4" r="17.3" fill="url(#halo)"/>
+      <circle cx="32.6" cy="-32.4" r="4.6"><title>Singapore — 69</title></circle>
+      <circle cx="8.5" cy="33.7" r="17.2" fill="url(#halo)"/>
+      <circle cx="8.5" cy="33.7" r="4.5"><title>Vietnam — 67</title></circle>
+      <circle cx="-48.6" cy="-16.4" r="17.2" fill="url(#halo)"/>
+      <circle cx="-48.6" cy="-16.4" r="4.5"><title>Hong Kong — 67</title></circle>
+      <circle cx="65.3" cy="-11.3" r="16.4" fill="url(#halo)"/>
+      <circle cx="65.3" cy="-11.3" r="4.3"><title>Philippines — 48</title></circle>
+      <circle cx="-47.4" cy="35.0" r="16.2" fill="url(#halo)"/>
+      <circle cx="-47.4" cy="35.0" r="4.3"><title>Saudi Arabia — 45</title></circle>
+      <circle cx="2.4" cy="-41.2" r="15.1" fill="url(#halo)"/>
+      <circle cx="2.4" cy="-41.2" r="4.0"><title>Turkey — 28</title></circle>
+      <circle cx="46.9" cy="25.4" r="14.7" fill="url(#halo)"/>
+      <circle cx="46.9" cy="25.4" r="3.9"><title>United Arab Emirates — 24</title></circle>
+      <circle cx="-73.9" cy="5.2" r="14.2" fill="url(#halo)"/>
+      <circle cx="-73.9" cy="5.2" r="3.7"><title>Taiwan — 20</title></circle>
+      <circle cx="62.3" cy="-34.8" r="14.2" fill="url(#halo)"/>
+      <circle cx="62.3" cy="-34.8" r="3.7"><title>Israel — 20</title></circle>
+      <circle cx="-16.3" cy="47.2" r="3.5"><title>Cambodia — 14</title></circle>
+      <circle cx="-40.9" cy="-34.7" r="3.4"><title>Pakistan — 12</title></circle>
+      <circle cx="78.9" cy="2.9" r="3.1"><title>Oman — 7</title></circle>
+      <circle cx="-76.2" cy="32.0" r="3.1"><title>Kazakhstan — 7</title></circle>
+      <circle cx="32.4" cy="-51.3" r="3.0"><title>Uzbekistan — 6</title></circle>
+      <circle cx="30.8" cy="43.8" r="3.0"><title>Myanmar — 6</title></circle>
+      <circle cx="-80.0" cy="-12.5" r="3.0"><title>Armenia — 6</title></circle>
+      <circle cx="88.3" cy="-26.8" r="2.8"><title>Qatar — 5</title></circle>
+      <circle cx="-49.5" cy="53.2" r="2.8"><title>Brunei — 5</title></circle>
+      <circle cx="-17.2" cy="-52.1" r="2.8"><title>Bangladesh — 5</title></circle>
+      <circle cx="77.1" cy="23.0" r="2.7"><title>Laos — 4</title></circle>
+      <circle cx="-97.8" cy="19.3" r="2.5"><title>Tajikistan — 3</title></circle>
+      <circle cx="66.9" cy="-52.8" r="2.5"><title>Mongolia — 3</title></circle>
+      <circle cx="0.7" cy="59.1" r="2.5"><title>Bhutan — 3</title></circle>
+      <circle cx="-70.1" cy="-34.1" r="2.5"><title>Bahrain — 3</title></circle>
+      <circle cx="104.2" cy="-9.9" r="2.3"><title>Sri Lanka — 2</title></circle>
+      <circle cx="-83.7" cy="49.9" r="2.3"><title>Kuwait — 2</title></circle>
+      <circle cx="18.0" cy="-64.4" r="2.3"><title>Georgia — 2</title></circle>
+      <circle cx="59.1" cy="45.0" r="2.3"><title>Cyprus — 2</title></circle>
+      <circle cx="-106.8" cy="-1.1" r="1.8"><title>Maldives — 1</title></circle>
+      <circle cx="98.9" cy="-44.6" r="1.8"><title>Iran — 1</title></circle>
+      <circle cx="-38.1" cy="67.7" r="1.8"><title>Azerbaijan — 1</title></circle>
+      <circle r="19" fill="url(#halo)"/><circle r="8"/><circle r="12" fill="none" stroke="#fff"/>
+      <text y="-84" stroke="#080808" stroke-width="5" paint-order="stroke">ASIA  2,299</text>
+    </g>
+    <g transform="translate(469 338)">
+      <title>Africa — 131 records</title>
+      <circle r="74" fill="url(#halo)" opacity=".63"/>
+      <ellipse rx="87.3" ry="50.3" fill="none" stroke="#999" stroke-dasharray="1 4" transform="rotate(-12)"/>
+      <ellipse rx="76.2" ry="38.5" fill="none" stroke="#555" transform="rotate(-12)"/>
+      <path d="M0 0L12.6 11.9M0 0L-30.2 -1.9M0 0L33.8 -13.2M0 0L-16.9 24.1M0 0L-13.8 -22.7M0 0L41.8 7.8M0 0L-49.9 13.9M0 0L30.6 -30.5M0 0L8.0 31.8M0 0L-46.2 -15.6M0 0L62.3 -10.8M0 0L-45.5 33.5M0 0L2.3 -39.6M0 0L45.2 24.5M0 0L-71.3 5.0M0 0L60.3 -33.7M0 0L-15.8 45.8M0 0L-39.7 -33.7M0 0L76.7 2.8M0 0L-74.2 31.2M0 0L31.6 -50.0M0 0L30.1 42.8" fill="none" stroke="#bbb" stroke-width=".95" opacity=".84"/>
+      <circle cx="12.6" cy="11.9" r="16.1" fill="url(#halo)"/>
+      <circle cx="12.6" cy="11.9" r="4.2"><title>South Africa — 42</title></circle>
+      <circle cx="-30.2" cy="-1.9" r="3.6"><title>Nigeria — 17</title></circle>
+      <circle cx="33.8" cy="-13.2" r="3.5"><title>Kenya — 14</title></circle>
+      <circle cx="-16.9" cy="24.1" r="3.3"><title>Morocco — 10</title></circle>
+      <circle cx="-13.8" cy="-22.7" r="3.3"><title>Ethiopia — 10</title></circle>
+      <circle cx="41.8" cy="7.8" r="3.1"><title>Ghana — 7</title></circle>
+      <circle cx="-49.9" cy="13.9" r="3.1"><title>Egypt — 7</title></circle>
+      <circle cx="30.6" cy="-30.5" r="2.5"><title>Djibouti — 3</title></circle>
+      <circle cx="8.0" cy="31.8" r="2.5"><title>Côte d&#x27;Ivoire — 3</title></circle>
+      <circle cx="-46.2" cy="-15.6" r="2.3"><title>Tanzania — 2</title></circle>
+      <circle cx="62.3" cy="-10.8" r="2.3"><title>Rwanda — 2</title></circle>
+      <circle cx="-45.5" cy="33.5" r="2.3"><title>Mozambique — 2</title></circle>
+      <circle cx="2.3" cy="-39.6" r="2.3"><title>Democratic Republic of the Congo — 2</title></circle>
+      <circle cx="45.2" cy="24.5" r="2.3"><title>Angola — 2</title></circle>
+      <circle cx="-71.3" cy="5.0" r="1.8"><title>Zimbabwe — 1</title></circle>
+      <circle cx="60.3" cy="-33.7" r="1.8"><title>Uganda — 1</title></circle>
+      <circle cx="-15.8" cy="45.8" r="1.8"><title>Togo — 1</title></circle>
+      <circle cx="-39.7" cy="-33.7" r="1.8"><title>Somalia — 1</title></circle>
+      <circle cx="76.7" cy="2.8" r="1.8"><title>Seychelles — 1</title></circle>
+      <circle cx="-74.2" cy="31.2" r="1.8"><title>Mauritius — 1</title></circle>
+      <circle cx="31.6" cy="-50.0" r="1.8"><title>Cameroon — 1</title></circle>
+      <circle cx="30.1" cy="42.8" r="1.8"><title>Cabo Verde — 1</title></circle>
+      <circle r="19" fill="url(#halo)"/><circle r="8"/><circle r="12" fill="none" stroke="#fff"/>
+      <text y="77" stroke="#080808" stroke-width="5" paint-order="stroke">AFRICA  131</text>
+    </g>
+    <g transform="translate(692 333)">
+      <title>Oceania — 327 records</title>
+      <circle r="61" fill="url(#halo)" opacity=".63"/>
+      <ellipse rx="72.0" ry="41.5" fill="none" stroke="#999" stroke-dasharray="1 4" transform="rotate(-12)"/>
+      <ellipse rx="62.8" ry="31.7" fill="none" stroke="#555" transform="rotate(-12)"/>
+      <path d="M0 0L13.1 12.4M0 0L-37.3 -2.4M0 0L44.7 -17.5M0 0L-23.2 33.1M0 0L-19.5 -32.1M0 0L59.9 11.2" fill="none" stroke="#bbb" stroke-width=".95" opacity=".84"/>
+      <circle cx="13.1" cy="12.4" r="20.8" fill="url(#halo)"/>
+      <circle cx="13.1" cy="12.4" r="5.5"><title>Australia — 281</title></circle>
+      <circle cx="-37.3" cy="-2.4" r="15.6" fill="url(#halo)"/>
+      <circle cx="-37.3" cy="-2.4" r="4.1"><title>New Zealand — 34</title></circle>
+      <circle cx="44.7" cy="-17.5" r="3.1"><title>Guam — 7</title></circle>
+      <circle cx="-23.2" cy="33.1" r="2.3"><title>N. Mariana Is. — 2</title></circle>
+      <circle cx="-19.5" cy="-32.1" r="2.3"><title>Fr. Polynesia — 2</title></circle>
+      <circle cx="59.9" cy="11.2" r="1.8"><title>Papua New Guinea — 1</title></circle>
+      <circle r="19" fill="url(#halo)"/><circle r="8"/><circle r="12" fill="none" stroke="#fff"/>
+      <text y="67" stroke="#080808" stroke-width="5" paint-order="stroke">OCEANIA  327</text>
+    </g>
+    <g transform="translate(385 226)">
+      <circle r="99" fill="url(#halo)"/>
+      <circle r="51" fill="none" stroke="#ccc" stroke-dasharray="1 4"/>
+      <circle r="44" fill="none" stroke="#fff" stroke-width="1.2" stroke-dasharray="26 9 4 5"/>
+      <circle r="37" fill="#080808" stroke="#fff"/>
+      <text y="-6" font-size="11" letter-spacing="1.2">WORLD</text>
+      <text y="13" font-size="17" font-weight="bold">9,865</text>
+    </g>
+  </g>
+</svg>

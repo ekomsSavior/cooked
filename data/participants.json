@@ -1,0 +1,128 @@
+[
+  {
+    "ref": "geonames:1842485",
+    "entity": "Magna PFV (마그나피에프브이)",
+    "role": "Applicant",
+    "fact": "Goyang City reported that Magna PFV received a building permit in March 2023 and filed a commencement notice in June 2024.",
+    "url": "https://www.goyang.go.kr/news/user/bbs/BD_selectBbs.do?q_bbsCode=1090&q_bbscttSn=20240828154243363&q_estnColumn1=All"
+  },
+  {
+    "ref": "geonames:1846371",
+    "entity": "Pine DC PFV (파인디씨PFV)",
+    "role": "Developer",
+    "fact": "Daewoo E&C identified Pine DC PFV as the developer when it announced their construction contract in December 2025.",
+    "url": "https://www.daewooenc.com/news/news-view?idx=14553"
+  },
+  {
+    "ref": "geonames:1843137",
+    "entity": "Gangneung DC PEF (강릉디씨피이에프)",
+    "role": "Developer",
+    "fact": "The developer’s representative attended the Gangneung project’s groundbreaking ceremony in March 2026.",
+    "url": "https://www.kwnews.co.kr/article/202603262104249"
+  },
+  {
+    "ref": "geonames:2173310",
+    "entity": "Urbis",
+    "role": "Application filer",
+    "fact": "Urbis filed the development application for the Bundamba proposal with Ipswich City Council in 2018.",
+    "url": "https://www.itnews.com.au/news/urbis-files-plans-for-brisbane-data-centre-build-513960"
+  },
+  {
+    "ref": "geonames:3843123",
+    "entity": "Cooperativa CALF",
+    "role": "Project partner",
+    "fact": "In June 2026, CALF presented its joint data center project with the Municipality of Neuquén at Bariloche Smart City.",
+    "url": "https://www.cooperativacalf.com.ar/calf-expuso-en-bariloche-su-modelo-de-transformacion-cooperativa/"
+  },
+  {
+    "ref": "geonames:5180843",
+    "entity": "Mey & Sulla, LLP",
+    "role": "Developer’s counsel",
+    "fact": "Blakely’s August 2025 public meeting transcript lists the firm as counsel for the developer.",
+    "url": "https://webgen1files.revize.com/blakelypa/August%202025%20Minutes.pdf"
+  },
+  {
+    "ref": "geonames:4977882",
+    "entity": "Town of Scarborough",
+    "role": "Planning review",
+    "fact": "The town’s planning office rejected the master plan application as incomplete in April 2026.",
+    "url": "https://www.mainepublic.org/climate/2026-05-06/scarborough-considers-data-center-pause-after-development-proposal"
+  },
+  {
+    "ref": "geonames:5568295",
+    "entity": "Dunlieh Infrastructure Group",
+    "role": "Prospective developer",
+    "fact": "In July 2026, SFGATE identified Dunlieh as the prospective developer through county planning correspondence.",
+    "url": "https://www.sfgate.com/tech/article/shasta-data-mystery-22339208.php"
+  },
+  {
+    "ref": "geonames:5247970",
+    "entity": "Grant County Economic Development Corp.",
+    "role": "Economic development agency",
+    "fact": "The organization’s executive director presented the proposal at its December 2025 annual meeting.",
+    "url": "https://wisconsinwatch.org/2026/06/a-2-billion-proposal-then-silence-how-a-driftless-area-data-center-deal-fell-apart/"
+  },
+  {
+    "ref": "geonames:5332937",
+    "entity": "Global Stack LLC",
+    "role": "Concept presenter",
+    "fact": "Global Stack presented its idea to the Fairgrounds Advisory Committee in June 2026, and the city later ended discussions.",
+    "url": "https://www.sfchronicle.com/california/article/calistoga-data-center-22328978.php"
+  },
+  {
+    "ref": "geonames:4421935",
+    "entity": "Crossroads Economic Partnership",
+    "role": "Rezoning advocate",
+    "fact": "In March 2026 the partnership’s executive director urged the city board to approve conditional rezoning.",
+    "url": "https://mississippitoday.org/2026/03/10/clarksdale-data-center-proposal/"
+  },
+  {
+    "ref": "geonames:4918393",
+    "entity": "Bristol Town Council",
+    "role": "Zoning authority",
+    "fact": "The council formally accepted the withdrawal of the Bristol Innovation Park rezoning request.",
+    "url": "https://www.abc57.com/news/Bristol-council-accepts-Innovation-Park-withdrawal"
+  },
+  {
+    "ref": "geonames:4398730",
+    "entity": "Moberly Area Economic Development Corporation",
+    "role": "Economic development agency",
+    "fact": "The agency listed Project Tiger Zou among its prospects in the November–December 2025 activity report.",
+    "url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/moberly-meet-b1f2d06cb1df41dea662239e37259894/ITEM-Attachment-001-129fe376fd124959923d817f5399c4e1.pdf#page=4"
+  },
+  {
+    "ref": "geonames:2931574",
+    "entity": "FAB",
+    "role": "Land developer",
+    "fact": "FAB presented the Blue Future proposal at a public meeting in October 2025 and a workshop in February 2026.",
+    "url": "https://www.eisenach.de/blue-future/"
+  },
+  {
+    "ref": "geonames:2636840",
+    "entity": "ACRE",
+    "role": "Developer",
+    "fact": "ACRE withdrew its August 2026 proposal with a data centre option and replaced it with an industrial and logistics proposal.",
+    "url": "https://www.corewexhamstreet.com/"
+  },
+  {
+    "ref": "geonames:2640288",
+    "entity": "Avonmouth Data Centre Limited",
+    "role": "Permit applicant",
+    "fact": "On 24 June 2026 the Environment Agency published notice of the company’s environmental permit application.",
+    "url": "https://www.gov.uk/government/publications/bs11-0yu-avonmouth-data-centre-limited-environmental-permit-application-advertisement-eprzp3925mpa001/bs11-0yu-avonmouth-data-centre-limited-environmental-permit-application-advertisement-eprzp3925mpa001"
+  },
+  {
+    "ref": "geonames:2524589",
+    "entity": "Energy Vault Sulcis S.r.l.",
+    "role": "Project promoter",
+    "fact": "In August 2026 Italy’s industry ministry named the company as promoter of Digital Vault Sulcis.",
+    "url": "https://www.mimit.gov.it/it/notizie-stampa/data-center-ok-cdm-a-strategicita-per-due-investimenti-in-lombardia-e-sardegna-per-6-8-mld"
+  },
+  {
+    "ref": "geonames:8542188",
+    "entity": "Fonds Mohammed VI pour l’Investissement & Groupe CDG",
+    "role": "Local context only",
+    "fact": "Both signed the 2026 Igoudar Numérique study agreement in Dakhla. The ministry does not establish a link to the Atlas record. The two proposals remain separate.",
+    "url": "https://www.mmsp.gov.ma/fr/actualites/r%C3%A9union-du-comit%C3%A9-strat%C3%A9gique-dans-le-cadre-de-la-mise-en-%C5%93uvre-du-programme-%C2%AB-igoudar-num%C3%A9rique-de-dakhla%C2%BB-tigmia"
+  }
+]

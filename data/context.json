@@ -1,0 +1,12 @@
+{
+  "ashburn": {
+    "name": "Ashburn",
+    "country": "USA",
+    "records": 57,
+    "scope": "Town, Virginia, United States",
+    "date": "2026-10-08",
+    "source": "AI Buildout Frontier, methodology, How records are placed",
+    "sourceURL": "https://aibuildoutfrontier.org/methodology/",
+    "note": "The town figure counts records assigned to a town point. It is already included in the national figure and is unsuitable for direct comparison with a country total."
+  }
+}

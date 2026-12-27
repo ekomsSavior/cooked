@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="COOKED, a global data center galaxy, world map and open research dataset from saviorSEC.">
+<title>COOKED · Data center galaxy</title>
+<link rel="canonical" href="https://cooked.churchofmalware.org/">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#galaxy" aria-label="COOKED home">
+    <svg viewBox="0 0 50 44" width="50" height="44" fill="none" stroke="currentColor" aria-hidden="true">
+      <g transform="rotate(-34 25 22)">
+        <ellipse cx="25" cy="22" rx="25" ry="8" stroke-width="1.7"/>
+        <ellipse cx="25" cy="22" rx="21" ry="12" stroke-width="1.4"/>
+        <ellipse cx="25" cy="22" rx="16.5" ry="15" stroke-width="1.5"/>
+        <ellipse cx="25" cy="22" rx="11.5" ry="10" stroke-width="2.5"/>
+        <circle cx="25" cy="22" r="4" fill="currentColor"/>
+        <circle cx="45" cy="17" r="2.4" fill="currentColor"/>
+      </g>
+    </svg>
+    <span>COOKED<small>BY SAVIORSEC</small></span>
+  </a>
+  <nav aria-label="Workspace">
+    <a href="#galaxy" data-view="galaxy"><i data-icon="orbit"></i>Galaxy</a>
+    <a href="#map" data-view="map"><i data-icon="earth"></i>World map</a>
+    <a href="#data" data-view="data"><i data-icon="data"></i>Research data</a>
+  </nav>
+  <div class="header-end"><button class="round" data-info aria-label="Map guide and sources" title="Map guide and sources"><i data-icon="help"></i></button>
+  <a class="return" href="https://churchofmalware.org/work/" target="_blank" rel="noopener">saviorSEC<i data-icon="out"></i></a></div>
+</header>
+<main id="workspace">
+  <canvas id="space" aria-label="Interactive galaxy. Choose a region or use search to explore with a keyboard."></canvas>
+  <div id="labels"></div>
+  <section class="title">
+    <div class="eyebrow"><span class="signal"></span><span id="mode-label">Global overview</span></div>
+    <h1 id="heading">Data center galaxy</h1>
+    <div id="metrics"></div>
+  </section>
+  <div class="finder">
+    <label class="field"><i data-icon="search"></i><input id="query" placeholder="Search countries or regions" aria-label="Search countries or regions" type="search" autocomplete="off"><kbd>/</kbd></label>
+    <div id="matches" class="panel" hidden></div>
+  </div>
+  <div class="panel" id="legend">
+    <button id="legend-toggle" class="eyebrow" aria-expanded="true" aria-controls="regions"><i data-icon="layers"></i><span id="legend-caption">Regions</span><i data-icon="up"></i></button>
+    <div id="regions"></div>
+  </div>
+  <div id="playback" class="panel">
+    <button id="pause" aria-label="Show tally" title="Show tally"><i data-icon="play"></i> Tally</button>
+    <button id="speed" title="Change motion speed" aria-label="Change motion speed">1×</button>
+    <span class="divider"></span>
+    <button id="layer" aria-expanded="false" aria-controls="layers"><i data-icon="flow"></i><span id="layer-name">Atlas records</span><i data-icon="up"></i></button>
+    <div class="panel" id="layers" hidden>
+      <button data-layer="records">Atlas records<small>Published counts by region</small></button>
+      <button data-layer="internet">Internet traffic<small>2024 mobile broadband totals</small></button>
+      <button data-layer="traffic">Local traffic<small>Load your own country totals</small></button>
+    </div>
+  </div>
+  <div id="projection" class="panel" hidden><button data-projection="flat">Flat map</button><button data-projection="globe">Globe</button></div>
+  <div class="tools">
+    <div class="panel"><button id="plus" title="Zoom in" aria-label="Zoom in"><i data-icon="plus"></i></button>
+      <button id="minus" title="Zoom out" aria-label="Zoom out"><i data-icon="minus"></i></button>
+      <button id="fit" title="Reset view" aria-label="Reset view"><i data-icon="fit"></i></button></div>
+    <button class="panel" id="expand" aria-label="Full screen" title="Full screen"><i data-icon="expand"></i></button>
+  </div>
+  <div id="tally" class="panel" hidden></div>
+  <div id="hint" hidden></div>
+  <aside id="inspector" class="panel" aria-label="Selection details" hidden></aside>
+  <section id="dataset" hidden>
+    <div class="eyebrow">Open research &nbsp; / &nbsp; 08 Oct 2026</div>
+    <h1>Data center records</h1>
+    <p>Atlas counts include planned and retired projects. Mobile traffic is a separate national measure in exabytes from the ITU. A dash means no reported value.</p>
+    <div id="summary"></div>
+    <div class="filters">
+      <label class="field"><i data-icon="search"></i><input id="filter" type="search" aria-label="Filter countries" placeholder="Search country, code or company"></label>
+      <select id="filter-region" aria-label="Filter region"><option value="">All regions</option></select>
+      <button data-info>Sources &amp; methods</button>
+      <button id="export" class="primary"><i data-icon="download"></i>Export data</button>
+    </div>
+    <div id="result-count" class="eyebrow" role="status"></div>
+    <div class="table-scroll"><table><thead><tr id="columns"></tr></thead><tbody id="records"></tbody></table></div>
+    <p class="credit">Justin Kollar · Infrastructure Lab, National University of Singapore · Adapted by AI Buildout Frontier · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  </section>
+</main>
+<footer>
+  <button data-info><i data-icon="calendar"></i>08 Oct 2026</button>
+  <span id="explain"></span>
+  <a href="https://git.churchofmalware.org/ek0mssavi0r/cooked" target="_blank" rel="noopener"><i data-icon="git"></i>Source on Gitea<i data-icon="out"></i></a>
+</footer>
+<dialog aria-labelledby="dialog-title" id="modal"><button id="dismiss" class="round" aria-label="Close dialog"><i data-icon="close"></i></button><div id="content"></div></dialog>
+<noscript>Enable JavaScript to explore the data offline.</noscript>
+<!-- SNAPSHOT -->
+<script src="land.js"></script>
+<script src="globe.js"></script>
+<script src="coast-data.js"></script>
+<script src="coast.js"></script>
+<script src="traffic.js"></script>
+<script src="map.js"></script>
+<script src="organizations.js"></script>
+<script src="dataset.js"></script>
+<script src="app.js"></script>
+</body></html>

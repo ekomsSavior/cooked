@@ -1,0 +1,644 @@
+[
+  {
+    "country": "SGP",
+    "name": "Google Singapore · fourth facility",
+    "operator": "Google",
+    "parent": "Alphabet Inc.",
+    "source": "https://www.datacenters.google/locations/singapore/",
+    "parentSource": "https://abc.xyz/assets/7b/19/1cfce14d4a09a8aa9ad8580219b1/pro012701-1-alphabet-courtesy-edgar.pdf#page=4",
+    "fact": "Google reports completing its fourth Singapore facility in 2024, following its first opening in 2013.",
+    "traffic": null,
+    "kind": "Facility",
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "2026 Environmental Report",
+      "url": "https://sustainability.google/reports/google-2026-environmental-report/",
+      "scope": "Company",
+      "finding": "Page 95 lists power usage effectiveness for selected sites through 2025 without annual incoming or outgoing data volumes."
+    }
+  },
+  {
+    "country": "USA",
+    "name": "Prineville Data Center",
+    "operator": "Meta",
+    "parent": null,
+    "source": "https://datacenters.atmeta.com/prineville-15-years-of-investment/",
+    "fact": "Meta describes its first data center and reports more than $2 billion in investment at Prineville.",
+    "traffic": null,
+    "kind": "Campus",
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "2026 Meta Sustainability Report",
+      "url": "https://sustainability.atmeta.com/wp-content/uploads/2026/08/Meta-2026-Sustainability-Report.pdf#page=74",
+      "scope": "Facility",
+      "finding": "Page 74 lists annual electricity use for all five facilities through 2025 without incoming or outgoing data volumes."
+    }
+  },
+  {
+    "country": "FIN",
+    "name": "Hamina data center",
+    "operator": "Google",
+    "parent": "Alphabet Inc.",
+    "source": "https://www.datacenters.google/locations/hamina-finland/",
+    "parentSource": "https://abc.xyz/assets/7b/19/1cfce14d4a09a8aa9ad8580219b1/pro012701-1-alphabet-courtesy-edgar.pdf#page=4",
+    "fact": "Google describes the reuse of a former paper mill and a heat recovery partnership with the local energy company.",
+    "traffic": null,
+    "kind": "Campus",
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "2026 Environmental Report",
+      "url": "https://sustainability.google/reports/google-2026-environmental-report/",
+      "scope": "Company",
+      "finding": "Page 95 lists power usage effectiveness for selected sites through 2025 without annual incoming or outgoing data volumes."
+    }
+  },
+  {
+    "country": "CHL",
+    "name": "Quilicura data center",
+    "operator": "Google",
+    "parent": "Alphabet Inc.",
+    "parentSource": "https://abc.xyz/assets/7b/19/1cfce14d4a09a8aa9ad8580219b1/pro012701-1-alphabet-courtesy-edgar.pdf#page=4",
+    "source": "https://datacenters.google/intl/es-419/locations/quilicura-chile/",
+    "fact": "Google dates the opening to January 2015 and describes local wetland restoration and irrigation projects.",
+    "traffic": null,
+    "kind": "Facility",
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "2026 Environmental Report",
+      "url": "https://sustainability.google/reports/google-2026-environmental-report/",
+      "scope": "Company",
+      "finding": "Page 95 lists power usage effectiveness for selected sites through 2025 without annual incoming or outgoing data volumes."
+    }
+  },
+  {
+    "country": "AUS",
+    "name": "S1 data center",
+    "operator": "NEXTDC",
+    "parent": null,
+    "source": "https://www.nextdc.com/hubfs/ASX%20Announcements/2687353-NXT%20-%20Half%20Year%20Results%20Presentation.pdf#page=17",
+    "fact": "NEXTDC reported a five-star NABERS rating and TRUE Zero Waste certification for S1. Its FY25 report says the NABERS rating had expired and recertification was underway.",
+    "traffic": null,
+    "kind": "Facility",
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "NEXTDC FY25 Environmental, Social and Governance Report",
+      "url": "https://www.nextdc.com/hubfs/ASX%20Announcements/FY25%20Environmental%2C%20Social%20and%20Governance%20Report.pdf",
+      "scope": "Company",
+      "finding": "NEXTDC records S1’s TRUE waste certification and the expiry of its five-star NABERS rating, with no annual data traffic total for S1."
+    }
+  },
+  {
+    "country": "ZAF",
+    "name": "Cape Town CPT1",
+    "operator": "Africa Data Centres",
+    "parent": "Cassava Technologies",
+    "source": "https://www.africadatacentres.com/africa-data-centres-and-dpa-sa-breaks-ground-on-solar-farm-in-free-state/",
+    "parentSource": "https://www.africadatacentres.com/about/",
+    "fact": "The operator named Cape Town as the first planned beneficiary of its renewable energy agreement. The announcement does not measure energy delivered.",
+    "traffic": null,
+    "kind": "Facility",
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "Africa Data Centres Sustainability Report 2024",
+      "url": "https://www.cassavatechnologies.com/wp-content/uploads/2024/09/Africa_DataCentres_Sustainability_Report_2024.pdf",
+      "scope": "Company",
+      "finding": "The report covers energy, emissions and local initiatives but gives no annual traffic totals for CPT1 or Nairobi."
+    }
+  },
+  {
+    "country": "SGP",
+    "name": "Equinix SG5",
+    "kind": "Facility",
+    "operator": "Equinix",
+    "parent": null,
+    "source": "https://newsroom.equinix.com/2022-04-21-Equinix-Supports-Singapores-Green-Plan-and-Regional-Digital-Hub-Ambitions-by-Expanding-Its-Fifth-Data-Center",
+    "fact": "In 2022 Equinix reported that SG5 earned Green Mark Platinum certification from Singapore’s Building and Construction Authority.",
+    "traffic": null,
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "2025 Sustainability Report",
+      "url": "https://www.equinix.com/about/sustainability/annual-report",
+      "scope": "Portfolio",
+      "finding": "The 2025 sustainability data summary reports portfolio energy efficiency without annual incoming or outgoing data volumes for these facilities."
+    }
+  },
+  {
+    "country": "SGP",
+    "name": "Keppel DC Singapore 7",
+    "kind": "Facility",
+    "operator": "Keppel",
+    "parent": null,
+    "source": "https://www.keppel.com/media/keppels-latest-data-centre-in-singapore-achieves-bca-green-mark-platinum-award/",
+    "fact": "Keppel reports that Singapore 7 received the BCA-IMDA Green Mark Platinum Award in 2022.",
+    "traffic": null,
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "Keppel DC REIT Sustainability Report 2025",
+      "url": "https://www.keppeldcreit.com/en/file/sustainability/sustainability-report/kdcr-sr2025.pdf",
+      "scope": "Portfolio",
+      "finding": "The REIT includes Singapore 7 in its 2025 portfolio energy figures and gives no annual data traffic total for the facility."
+    }
+  },
+  {
+    "country": "KOR",
+    "name": "GAK Sejong",
+    "kind": "Facility",
+    "operator": "NAVER",
+    "parent": null,
+    "source": "https://www.navercorp.com/en/media/pressReleasesDetail?seq=31846",
+    "fact": "In June 2024 NAVER announced LEED Platinum certification for GAK Sejong and highlighted its efforts to preserve the natural landscape.",
+    "traffic": null,
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "2024 NAVER Climate Information Disclosure Report",
+      "url": "https://www.navercorp.com/api/article/download/d5a77423-433f-4a5b-adc4-a15873c7c0df",
+      "scope": "Company",
+      "finding": "NAVER lists emissions reductions for GAK Sejong by initiative and gives no annual data traffic total for the facility."
+    }
+  },
+  {
+    "country": "IND",
+    "name": "STT Bengaluru 3",
+    "kind": "Facility",
+    "operator": "STT GDC India",
+    "parent": null,
+    "source": "https://assets.sttelemediagdc.com/sttgdc/global_en/public/2026-03/STT-GDC-India-ESG-Report-FY2025.pdf#page=9",
+    "fact": "In its FY2025 sustainability report, STT GDC India listed Indian Green Building Council certifications for both net zero water and net zero energy.",
+    "traffic": null,
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "STT GDC India Environmental, Social, and Governance Report FY 2025",
+      "url": "https://assets.sttelemediagdc.com/sttgdc/global_en/public/2026-03/STT-GDC-India-ESG-Report-FY2025.pdf#page=9",
+      "scope": "Company",
+      "finding": "The report lists Bengaluru 3’s net zero water and energy certifications, with no annual data traffic total for the facility."
+    }
+  },
+  {
+    "country": "IDN",
+    "name": "JC2 campus",
+    "kind": "Campus",
+    "operator": "Princeton Digital Group",
+    "parent": null,
+    "source": "https://princetondg.com/press-releases/princeton-digital-group-converts-usd-105-million-loan-into-green-financing-for-indonesia-data-center/",
+    "fact": "Princeton Digital Group reports that JC2 received Green Mark Platinum certification in 2023 and that the company converted its loan to green financing in 2025.",
+    "traffic": null,
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "Princeton Digital Group Sustainability Report 2024-2025",
+      "url": "https://princetondg.com/wp-content/uploads/2025/07/PDG-SustainabilityReport24-25.pdf#page=37",
+      "scope": "Portfolio",
+      "finding": "The portfolio table lists design energy efficiency targets for JC2 and JH1 and gives no annual data traffic totals for either campus."
+    }
+  },
+  {
+    "country": "MYS",
+    "name": "JH1 campus",
+    "kind": "Campus",
+    "operator": "Princeton Digital Group",
+    "parent": null,
+    "source": "https://princetondg.com/press-releases/princeton-digital-group-delivers-phase-one-of-its-150mw-ai-ready-jh1-campus-in-sedenak-tech-park-johor/",
+    "fact": "In July 2024 Princeton Digital Group reported securing a 1.276 billion ringgit green loan for JH1 in May of that year.",
+    "traffic": null,
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "Princeton Digital Group Sustainability Report 2024-2025",
+      "url": "https://princetondg.com/wp-content/uploads/2025/07/PDG-SustainabilityReport24-25.pdf#page=37",
+      "scope": "Portfolio",
+      "finding": "The portfolio table lists design energy efficiency targets for JC2 and JH1 and gives no annual data traffic totals for either campus."
+    }
+  },
+  {
+    "country": "JPN",
+    "name": "TOK1 campus",
+    "kind": "Campus",
+    "operator": "AirTrunk",
+    "parent": null,
+    "source": "https://airtrunk.com/airtrunk-secures-largest-financing-for-a-data-centre-in-japan-with-us1-2-billion-green-loan-for-its-flagship-tokyo-campus/",
+    "fact": "In March 2026 AirTrunk pledged to direct incentives from its green loan to community programs in Japan, including science education and conservation.",
+    "traffic": null,
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "AirTrunk Sustainability Report FY26",
+      "url": "https://airtrunk.com/wp-content/uploads/2026/10/AT_Sustainability-Report-2026.pdf",
+      "scope": "Company",
+      "finding": "AirTrunk reports green financing for TOK1 and a careers event at SYD3, with no annual data traffic totals for either campus."
+    }
+  },
+  {
+    "country": "AUS",
+    "name": "SYD3 campus",
+    "kind": "Campus",
+    "operator": "AirTrunk",
+    "parent": null,
+    "source": "https://airtrunk.com/wp-content/uploads/2025/10/AT_Sustainability-Report-2025-Final.pdf#page=35",
+    "fact": "AirTrunk’s FY2025 sustainability report describes collecting native seeds for propagation and future replanting at SYD3.",
+    "traffic": null,
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "AirTrunk Sustainability Report FY26",
+      "url": "https://airtrunk.com/wp-content/uploads/2026/10/AT_Sustainability-Report-2026.pdf",
+      "scope": "Company",
+      "finding": "AirTrunk reports green financing for TOK1 and a careers event at SYD3, with no annual data traffic totals for either campus."
+    }
+  },
+  {
+    "country": "KEN",
+    "name": "NBO campus",
+    "kind": "Campus",
+    "operator": "iColo",
+    "parent": "Digital Realty",
+    "source": "https://www.icolo.io/news/icolo-a-digital-realty-company-expands-renewable-energy-footprint-with-installation-of-solar-panels-in-kenya/",
+    "parentSource": "https://www.icolo.io/news/icolo-a-digital-realty-company-expands-renewable-energy-footprint-with-installation-of-solar-panels-in-kenya/",
+    "fact": "In August 2024 iColo reported completing new solar installations across two Kenyan campuses, including NBO.",
+    "traffic": null,
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "iColo: A Digital Realty Company Expands Renewable Energy Footprint with Installation of Solar Panels in Kenya",
+      "url": "https://www.icolo.io/news/icolo-a-digital-realty-company-expands-renewable-energy-footprint-with-installation-of-solar-panels-in-kenya/",
+      "scope": "Campus",
+      "finding": "The 2024 announcement reports more than 450 kW of new solar capacity at NBO and gives no annual inbound or outbound traffic totals."
+    }
+  },
+  {
+    "country": "KEN",
+    "name": "Africa Data Centres Nairobi facility",
+    "kind": "Facility",
+    "operator": "Africa Data Centres",
+    "parent": "Cassava Technologies",
+    "source": "https://www.africadatacentres.com/africa-data-centres-kenya-facility-awarded-global-environmental-and-safety-certifications/",
+    "parentSource": "https://www.africadatacentres.com/africa-data-centres-to-become-the-first-east-african-edge-certified-facility/",
+    "fact": "In October 2021 Africa Data Centres announced that its Kenyan facility had earned ISO 14001 environmental management certification.",
+    "traffic": null,
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "Africa Data Centres Sustainability Report 2024",
+      "url": "https://www.cassavatechnologies.com/wp-content/uploads/2024/09/Africa_DataCentres_Sustainability_Report_2024.pdf",
+      "scope": "Company",
+      "finding": "The report covers energy, emissions and local initiatives but gives no annual traffic totals for CPT1 or Nairobi."
+    }
+  },
+  {
+    "country": "MOZ",
+    "name": "Raxio MZ1",
+    "kind": "Facility",
+    "operator": "Raxio Data Centres",
+    "parent": null,
+    "source": "https://www.raxiogroup.com/raxio-strengthens-backbone-of-africas-digital-economy-with-launch-of-raxio-mozambique/",
+    "fact": "At the May 2024 opening, Raxio said it expected renewables to supply a large share of its electricity. The announcement gave no measured share for MZ1.",
+    "traffic": null,
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "Raxio Strengthens Backbone of Africa’s Digital Economy with launch of Raxio Mozambique",
+      "url": "https://www.raxiogroup.com/raxio-strengthens-backbone-of-africas-digital-economy-with-launch-of-raxio-mozambique/",
+      "scope": "Facility",
+      "finding": "The 2024 announcement describes planned renewable electricity use at MZ1 but gives no measured annual data volumes."
+    }
+  },
+  {
+    "country": "ZAF",
+    "name": "JB4 Bredell Campus",
+    "kind": "Campus",
+    "operator": "Teraco",
+    "parent": "Digital Realty",
+    "source": "https://www.teraco.co.za/news/teraco-completes-significant-jb4-hyperscale-data-centre-expansion-incorporating-new-sustainability-designs/",
+    "parentSource": "https://www.teraco.co.za/news/teraco-completes-significant-jb4-hyperscale-data-centre-expansion-incorporating-new-sustainability-designs/",
+    "fact": "In August 2025 Teraco reported that it had completed an expansion designed to conserve water.",
+    "traffic": null,
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "Sustainability at Teraco",
+      "url": "https://www.teraco.co.za/about/sustainability/",
+      "scope": "Portfolio",
+      "finding": "Teraco reports 2025 water and energy efficiency across its portfolio and discusses JB4 solar expansion without disclosing annual JB4 traffic."
+    }
+  },
+  {
+    "country": "USA",
+    "name": "DC15 · Ashburn",
+    "kind": "Facility",
+    "operator": "Equinix",
+    "parent": null,
+    "source": "https://newsroom.equinix.com/2023-12-20-Equinix-Fully-Allocates-4-9-Billion-of-Green-Bond-Proceeds",
+    "fact": "In 2023, Equinix reported using green bond proceeds to support energy-efficiency research at its Co-Innovation Facility in Ashburn, Virginia.",
+    "traffic": null,
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "2025 Sustainability Report",
+      "url": "https://www.equinix.com/about/sustainability/annual-report",
+      "scope": "Portfolio",
+      "finding": "The 2025 sustainability data summary reports portfolio energy efficiency without annual incoming or outgoing data volumes for these facilities."
+    }
+  },
+  {
+    "country": "USA",
+    "name": "Henrico Data Center",
+    "kind": "Campus",
+    "operator": "Meta",
+    "parent": null,
+    "source": "https://datacenters.atmeta.com/2020/08/henrico-county-we-are-online/",
+    "fact": "In August 2020, the company reported recycling more than 80% of the construction waste generated so far at the Virginia campus.",
+    "traffic": null,
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "2026 Meta Sustainability Report",
+      "url": "https://sustainability.atmeta.com/wp-content/uploads/2026/08/Meta-2026-Sustainability-Report.pdf#page=74",
+      "scope": "Facility",
+      "finding": "Page 74 lists annual electricity use for all five facilities through 2025 without incoming or outgoing data volumes."
+    }
+  },
+  {
+    "country": "CAN",
+    "name": "TR5 · Toronto",
+    "kind": "Facility",
+    "operator": "Equinix",
+    "parent": null,
+    "source": "https://newsroom.equinix.com/2024-06-05-Help-Us-Heat-Our-Neighbors-Equinix-Makes-Data-Center-Heat-Available-to-Warm-Nearby-Buildings-and-Swimming-Pools",
+    "fact": "In 2024, Equinix reported that homes and a university in Markham used heat recovered from TR5.",
+    "traffic": null,
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "2025 Sustainability Report",
+      "url": "https://www.equinix.com/about/sustainability/annual-report",
+      "scope": "Portfolio",
+      "finding": "The 2025 sustainability data summary reports portfolio energy efficiency without annual incoming or outgoing data volumes for these facilities."
+    }
+  },
+  {
+    "country": "BRA",
+    "name": "SP3 · São Paulo",
+    "kind": "Facility",
+    "operator": "Equinix",
+    "parent": null,
+    "source": "https://newsroom.equinix.com/2017-03-09-Equinix-Expands-Interconnection-Services-in-Brazil-with-Opening-of-Additional-Data-Center-in-Sao-Paulo",
+    "fact": "Equinix reported that SP3 had earned LEED Silver certification when it announced the opening in March 2017.",
+    "traffic": null,
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "2025 Sustainability Report",
+      "url": "https://www.equinix.com/about/sustainability/annual-report",
+      "scope": "Portfolio",
+      "finding": "The 2025 sustainability data summary reports portfolio energy efficiency without annual incoming or outgoing data volumes for these facilities."
+    }
+  },
+  {
+    "country": "URY",
+    "name": "Canelones data center",
+    "kind": "Facility",
+    "operator": "Google",
+    "parent": "Alphabet Inc.",
+    "parentSource": "https://abc.xyz/investor/founders-letters/2015/",
+    "source": "https://blog.google/company-news/inside-google/around-the-globe/google-latin-america/a-new-data-center-in-latin-america/",
+    "fact": "In August 2024, Google announced the start of construction in Canelones and pledged continued funding for community programs including digital skills training.",
+    "traffic": null,
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "2026 Environmental Report",
+      "url": "https://sustainability.google/reports/google-2026-environmental-report/",
+      "scope": "Company",
+      "finding": "Page 95 lists power usage effectiveness for selected sites through 2025 without annual incoming or outgoing data volumes."
+    }
+  },
+  {
+    "country": "FRA",
+    "name": "PA10 · Paris",
+    "kind": "Facility",
+    "operator": "Equinix",
+    "parent": null,
+    "source": "https://newsroom.equinix.com/2024-06-05-Help-Us-Heat-Our-Neighbors-Equinix-Makes-Data-Center-Heat-Available-to-Warm-Nearby-Buildings-and-Swimming-Pools",
+    "fact": "In June 2024, Equinix announced plans to share heat from PA10 with the Olympic Aquatic Centre in France.",
+    "traffic": null,
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "2025 Sustainability Report",
+      "url": "https://www.equinix.com/about/sustainability/annual-report",
+      "scope": "Portfolio",
+      "finding": "The 2025 sustainability data summary reports portfolio energy efficiency without annual incoming or outgoing data volumes for these facilities."
+    }
+  },
+  {
+    "country": "DEU",
+    "name": "MU4 · Aschheim",
+    "kind": "Facility",
+    "operator": "Equinix",
+    "parent": null,
+    "source": "https://newsroom.equinix.com/2023-12-20-Equinix-Fully-Allocates-4-9-Billion-of-Green-Bond-Proceeds",
+    "fact": "In 2023, Equinix described planting parts of the roof and façade at MU4 to encourage biodiversity and improve insulation.",
+    "traffic": null,
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "2025 Sustainability Report",
+      "url": "https://www.equinix.com/about/sustainability/annual-report",
+      "scope": "Portfolio",
+      "finding": "The 2025 sustainability data summary reports portfolio energy efficiency without annual incoming or outgoing data volumes for these facilities."
+    }
+  },
+  {
+    "country": "NLD",
+    "name": "AM4 · Amsterdam",
+    "kind": "Facility",
+    "operator": "Equinix",
+    "parent": null,
+    "source": "https://newsroom.equinix.com/2025-01-27-Onderzoek-naar-inzet-van-restwarmte-datacenter-voor-duurzame-warmtevoorziening-inwoners-Diemen-Equinix-en-gemeente-Diemen-tekenen-intentieverklaring",
+    "fact": "In January 2025, Equinix and the municipality of Diemen agreed to study whether heat from AM4 could warm homes and businesses.",
+    "traffic": null,
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "2025 Sustainability Report",
+      "url": "https://www.equinix.com/about/sustainability/annual-report",
+      "scope": "Portfolio",
+      "finding": "The 2025 sustainability data summary reports portfolio energy efficiency without annual incoming or outgoing data volumes for these facilities."
+    }
+  },
+  {
+    "country": "IRL",
+    "name": "Clonee Data Centre",
+    "kind": "Campus",
+    "operator": "Meta",
+    "parent": null,
+    "source": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Clonee-Data-Center.pdf#page=2",
+    "fact": "Meta reports more than €500,000 in grants for science, technology, engineering, arts and maths education in County Meath from 2023 through 2025.",
+    "traffic": null,
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "2026 Meta Sustainability Report",
+      "url": "https://sustainability.atmeta.com/wp-content/uploads/2026/08/Meta-2026-Sustainability-Report.pdf#page=74",
+      "scope": "Facility",
+      "finding": "Page 74 lists annual electricity use for all five facilities through 2025 without incoming or outgoing data volumes."
+    }
+  },
+  {
+    "country": "SWE",
+    "name": "Luleå Data Centre",
+    "kind": "Campus",
+    "operator": "Meta",
+    "parent": null,
+    "source": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Lulea-Data-Center.pdf#page=2",
+    "fact": "Meta reports donating 2.63 million Swedish kronor to FIRST Scandinavia in 2023 for science and technology education in Norrbotten schools.",
+    "traffic": null,
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "2026 Meta Sustainability Report",
+      "url": "https://sustainability.atmeta.com/wp-content/uploads/2026/08/Meta-2026-Sustainability-Report.pdf#page=74",
+      "scope": "Facility",
+      "finding": "Page 74 lists annual electricity use for all five facilities through 2025 without incoming or outgoing data volumes."
+    }
+  },
+  {
+    "country": "DNK",
+    "name": "Odense Data Center",
+    "kind": "Campus",
+    "operator": "Meta",
+    "parent": null,
+    "source": "https://datacenters.atmeta.com/2020/10/we-are-expanding-facebooks-odense-data-center/",
+    "fact": "Meta reported that its partnership with Fjernvarme Fyn began supplying recovered heat to the Odense community in 2020.",
+    "traffic": null,
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "2026 Meta Sustainability Report",
+      "url": "https://sustainability.atmeta.com/wp-content/uploads/2026/08/Meta-2026-Sustainability-Report.pdf#page=74",
+      "scope": "Facility",
+      "finding": "Page 74 lists annual electricity use for all five facilities through 2025 without incoming or outgoing data volumes."
+    }
+  },
+  {
+    "country": "DNK",
+    "name": "DEN02 · Ølgod",
+    "kind": "Campus",
+    "operator": "atNorth",
+    "parent": "CPP Investments (controlling shareholder)",
+    "parentSource": "https://newsroom.equinix.com/2026-09-02-CPP-Investments-and-Equinix-Complete-atNorth-Acquisition-to-Support-Growth-of-Leading-Nordic-Data-Center-Platform",
+    "source": "https://www.atnorth.com/news/selected-group-will-utilize-surplus-heat-from-atnorths-den02-data-center/",
+    "fact": "atNorth announced an agreement with Selected Group to use recovered heat for greenhouse crops. The partners projected completion of the first phase in 2028.",
+    "traffic": null,
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "Sustainability Report 2025",
+      "url": "https://www.atnorth.com/wp-content/uploads/2026/06/Sustainability-Report-2025.pdf",
+      "scope": "Company",
+      "finding": "The report describes DEN02 as a future development and discusses heat reuse plans without reporting annual campus traffic."
+    }
+  },
+  {
+    "name": "DATASIX",
+    "kind": "Facility",
+    "country": "AUT",
+    "operator": "DATASIX Rechenzentrumsbetriebs GmbH",
+    "parent": null,
+    "fact": "The annual disclosure identifies the same company as owner and operator. It reports renewable electricity use separately from data volumes.",
+    "source": "https://datasix.at/de/rechenzentrum",
+    "traffic": {
+      "year": 2025,
+      "inbound": "275",
+      "outbound": "400",
+      "unit": "PB",
+      "scope": "Annual facility totals",
+      "attribution": "Operator disclosure under the Austrian Energy Efficiency Act"
+    },
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "Energy efficiency disclosure · 2025",
+      "url": "https://datasix.at/de/rechenzentrum",
+      "scope": "Facility",
+      "finding": "Operator disclosure under the Austrian Energy Efficiency Act"
+    },
+    "owner": "DATASIX Rechenzentrumsbetriebs GmbH"
+  },
+  {
+    "name": "Rechenzentrum Graz",
+    "kind": "Facility",
+    "country": "AUT",
+    "operator": "Grazer Wechselseitige Versicherung AG",
+    "parent": null,
+    "fact": "GRAWE reports the two directions separately from storage capacity in its 2023 energy efficiency disclosure.",
+    "source": "https://www.grawe.at/fileadmin/grawe_at/Downloads/Other_Downloads/Angaben_ueber_die_Energieeffizienz_von_Rechenzentren_gemaess_Pgf_72a_EEffG_Berichtszeitraum_2023.pdf#page=1",
+    "traffic": {
+      "year": 2023,
+      "inbound": "0.004021",
+      "outbound": "0.010778",
+      "unit": "EB",
+      "scope": "Annual facility totals",
+      "attribution": "Operator disclosure under the Austrian Energy Efficiency Act"
+    },
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "Energy efficiency disclosure · 2023",
+      "url": "https://www.grawe.at/fileadmin/grawe_at/Downloads/Other_Downloads/Angaben_ueber_die_Energieeffizienz_von_Rechenzentren_gemaess_Pgf_72a_EEffG_Berichtszeitraum_2023.pdf#page=1",
+      "scope": "Facility",
+      "finding": "Operator disclosure under the Austrian Energy Efficiency Act"
+    }
+  },
+  {
+    "name": "Rechenzentrum Salzburg Stadt",
+    "kind": "Facility",
+    "country": "AUT",
+    "operator": "conova communications GmbH",
+    "parent": null,
+    "fact": "The operator reports identical annual volumes in both directions. The unmeasured storage field is excluded.",
+    "source": "https://www.conova.com/unternehmen/eeffg-reporting/",
+    "traffic": {
+      "year": 2025,
+      "inbound": "3.7",
+      "outbound": "3.7",
+      "unit": "EB",
+      "scope": "Annual facility totals",
+      "attribution": "Operator disclosure under the Austrian Energy Efficiency Act"
+    },
+    "reviewed": "2026-12-27",
+    "review": {
+      "title": "Energy efficiency disclosure · 2025",
+      "url": "https://www.conova.com/unternehmen/eeffg-reporting/",
+      "scope": "Facility",
+      "finding": "Operator disclosure under the Austrian Energy Efficiency Act"
+    }
+  },
+  {
+    "name": "VIH-B01",
+    "kind": "Facility",
+    "country": "AUT",
+    "operator": "Infineon IT Services GmbH",
+    "owner": "Infineon Technologies Austria AG",
+    "parent": null,
+    "fact": "Infineon reports energy and data traffic separately for each center. Its 2025 filing identifies both the asset owner and the operator.",
+    "source": "https://www.infineon.com/assets/row/public/documents/regions/austria/publikation-rechenzentren-2025.pdf#page=1",
+    "reviewed": "2026-12-27",
+    "traffic": {
+      "year": 2025,
+      "unit": "PB",
+      "inbound": "17.574",
+      "outbound": "15.111",
+      "scope": "Annual facility totals",
+      "attribution": "Infineon corporate energy disclosure, 13 May 2026"
+    },
+    "review": {
+      "title": "Energy efficiency disclosure · 2025",
+      "url": "https://www.infineon.com/assets/row/public/documents/regions/austria/publikation-rechenzentren-2025.pdf#page=1",
+      "scope": "Facility",
+      "finding": "Infineon corporate energy disclosure, 13 May 2026"
+    }
+  },
+  {
+    "name": "VIH-B02",
+    "kind": "Facility",
+    "country": "AUT",
+    "operator": "Infineon IT Services GmbH",
+    "owner": "Infineon Technologies Austria AG",
+    "parent": null,
+    "fact": "Infineon reports energy and data traffic separately for each center. Its 2025 filing identifies both the asset owner and the operator.",
+    "source": "https://www.infineon.com/assets/row/public/documents/regions/austria/publikation-rechenzentren-2025.pdf#page=1",
+    "reviewed": "2026-12-27",
+    "traffic": {
+      "year": 2025,
+      "unit": "PB",
+      "inbound": "16.488",
+      "outbound": "14.025",
+      "scope": "Annual facility totals",
+      "attribution": "Infineon corporate energy disclosure, 13 May 2026"
+    },
+    "review": {
+      "title": "Energy efficiency disclosure · 2025",
+      "url": "https://www.infineon.com/assets/row/public/documents/regions/austria/publikation-rechenzentren-2025.pdf#page=1",
+      "scope": "Facility",
+      "finding": "Infineon corporate energy disclosure, 13 May 2026"
+    }
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "title": "Cooked regional shares of data center records",
+  "unit": "Atlas record",
+  "geographic_level": "Country or territory (ADM0)",
+  "temporal_coverage": "Single inventory snapshot, including planned and retired projects",
+  "upstream": {
+    "creator": "Kollar, Justin",
+    "title": "Atlas of Data Center Politics",
+    "version": "0.1.0",
+    "publisher": "Infrastructure Lab, National University of Singapore",
+    "year": 2026,
+    "url": "https://www.atlasofdatacenterpolitics.com/",
+    "license": "CC-BY-4.0",
+    "data_updated": "2026-10-08"
+  },
+  "inputs": [
+    {
+      "path": "../data/dc_atlas_count_adm0.csv",
+      "primary_key": "unit_id",
+      "publisher": "AI Buildout Frontier",
+      "dataset": "abf-dc",
+      "version": "0.2.0",
+      "doi": "10.5281/zenodo.23645541",
+      "url": "https://data.aibuildoutfrontier.org/abf-dc/v0.2.0/dc_atlas_count_adm0.csv",
+      "retrieved": "2026-12-27",
+      "provenance": "AI Buildout Frontier adapted the Atlas national tables copied 14–18 October 2026, counting records by country. Cooked includes this aggregate CSV unchanged.",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "4ed23afe34e297ff2f71639ab145488b5b292b9978f7087c787f73eab3b1db51"
+    },
+    {
+      "path": "../data/regions.csv",
+      "primary_key": "id",
+      "provenance": "Cooked hand-assigned display groups and approximate label positions for the country table IDs. Only id and region are used here.",
+      "method": "../data/REGIONS.md",
+      "sha256": "c694acaf7df671ef488235c18580c37d33b85ef2dda991040baebf889a4c5e27"
+    }
+  ],
+  "analysis": {
+    "script": "shares.py",
+    "code_license": "MIT",
+    "join": "unit_id = id, one to one",
+    "method": "Sum each status by region and worldwide. Divide regional records by worldwide records and each status by records in its row.",
+    "output_format": "text/csv",
+    "output_license": "CC-BY-4.0",
+    "percent_decimal_places": 2,
+    "undefined_percent": ""
+  }
+}

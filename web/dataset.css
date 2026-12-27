@@ -1,0 +1,330 @@
+#dataset #summary {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr 1fr 1fr;
+  gap: 20px 16px;
+  padding: 22px 0;
+  margin: 28px 0;
+  border-block: 1px solid var(--border);
+  font-size: 13px;
+  color: var(--muted);
+}
+#dataset #summary strong {
+  display: block;
+  font-weight: 500;
+  font-size: clamp(25px, 3vw, 36px);
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  color: #fff;
+  margin-bottom: 6px;
+}
+#dataset .filters,
+#content .data-downloads {
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+}
+#dataset .filters .field {
+  flex: 1;
+  min-width: 0;
+  width: auto;
+  height: 44px;
+}
+#dataset .filters select,
+#dataset .filters button,
+#content .data-downloads button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding-inline: 16px;
+  border-radius: 9px;
+  font-size: 14px;
+  cursor: pointer;
+}
+#dataset .filters select,
+#dataset .filters button:not(.primary),
+#content .data-downloads button {
+  background: #161616;
+  border: 1px solid var(--border);
+  color: #eee;
+}
+#dataset .filters select:hover,
+#dataset .filters button:not(.primary):hover,
+#content .data-downloads button:enabled:hover {
+  background: #242424;
+  border-color: #707070;
+}
+#content .data-downloads {
+  flex-wrap: wrap;
+  margin-block: 15px 24px;
+}
+#content .data-downloads button {
+  flex: auto;
+}
+#content .data-downloads button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+#content .data-downloads svg {
+  width: 16px;
+  height: 16px;
+}
+#dataset #result-count {
+  margin: 26px 0 12px;
+}
+#dataset .table-scroll {
+  overflow: auto;
+  max-height: 64vh;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  scrollbar-color: #555 #111;
+}
+#dataset table {
+  width: 100%;
+  min-width: 800px;
+  border-spacing: 0;
+  font-size: 14px;
+}
+#dataset th,
+#dataset td {
+  padding: 0 15px;
+  text-align: right;
+  height: 49px;
+  border-bottom: 1px solid var(--border);
+}
+#dataset tr:last-child td {
+  border-bottom: none;
+}
+#dataset :is(th, td):is(:first-child, :nth-child(3)) {
+  text-align: left;
+}
+#dataset th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #191919;
+  color: #bdbdbd;
+  font-size: 12px;
+  font-weight: 500;
+}
+#dataset th:nth-child(4) {
+  width: 18%;
+  max-width: 190px;
+}
+#dataset table button {
+  color: inherit;
+  font: inherit;
+  text-align: inherit;
+}
+#dataset th button {
+  display: inline-block;
+  position: relative;
+  padding: 6px 14px 6px 0;
+  line-height: 1.35;
+}
+#dataset th button::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: calc(50% - 5px);
+  width: 5px;
+  height: 5px;
+  border-right: 1.5px solid;
+  border-bottom: 1.5px solid;
+  transform: rotate(45deg);
+  opacity: 0.4;
+}
+#dataset th[aria-sort='ascending'] button::after {
+  transform: translateY(3px) rotate(-135deg);
+}
+#dataset th[aria-sort] button::after,
+#dataset th button:hover::after {
+  opacity: 1;
+}
+#dataset th[aria-sort],
+#dataset th button:hover,
+#dataset td:nth-child(2) {
+  color: #fff;
+}
+#dataset tbody tr:hover {
+  background: #ffffff08;
+}
+#dataset td {
+  color: var(--muted);
+}
+#dataset td:is(:nth-child(2), :nth-child(n + 4)) {
+  font-family: var(--mono);
+  font-size: 13px;
+}
+#dataset td button {
+  display: inline-flex;
+  align-items: center;
+  color: #ededed;
+  padding-block: 10px;
+}
+#dataset td button span {
+  color: var(--muted);
+  font: 12px var(--mono);
+  margin-right: 4px;
+}
+#dataset td button:hover,
+#dataset td[colspan] button {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+@media (max-width: 820px) {
+  #dataset .filters {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  #dataset .filters select,
+  #dataset .filters button {
+    padding-inline: 8px;
+    font-size: 13px;
+  }
+  #dataset #summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    font-size: 12px;
+  }
+  #dataset table {
+    min-width: 670px;
+    font-size: 13px;
+  }
+  #dataset th,
+  #dataset td {
+    padding-inline: 9px;
+  }
+  #dataset th:first-child,
+  #dataset td:first-child:not([colspan]) {
+    position: sticky;
+    left: 0;
+    width: min(37vw, 180px);
+    border-right: 1px solid var(--border);
+  }
+  #dataset th:first-child {
+    z-index: 2;
+  }
+  #dataset td:first-child:not([colspan]) {
+    background: #101010;
+  }
+  #dataset td button {
+    display: block;
+    padding-block: 8px;
+  }
+  #dataset td button span {
+    display: block;
+    font-size: 10px;
+    margin: 0 0 2px;
+  }
+  #dataset td[colspan] button {
+    display: block;
+    margin-top: 3px;
+  }
+}
+@media (max-width: 540px) {
+  #dataset .filters .field,
+  #dataset .filters select {
+    grid-column: 1 / -1;
+  }
+  #dataset .filters .field input {
+    font-size: 16px;
+  }
+  #dataset #summary {
+    margin-block: 16px;
+    padding-block: 14px;
+  }
+}
+
+#dataset .data-scope {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  margin: -6px 0 16px;
+}
+#dataset .data-scope [role='group'] {
+  display: inline-flex;
+  flex-shrink: 0;
+  gap: 3px;
+  border-radius: 10px;
+  padding: 3px;
+  background: #111;
+  border: 1px solid var(--border);
+}
+#dataset .data-scope button {
+  min-height: 36px;
+  padding: 0 18px;
+  border-radius: 7px;
+  font-weight: 500;
+  color: #bbb;
+}
+#dataset .data-scope button[aria-pressed='true'] {
+  color: #101010;
+  background: #eee;
+}
+#dataset #place-coverage {
+  color: var(--muted);
+  font-size: 13px;
+  flex: 1 1 310px;
+  line-height: 1.5;
+}
+@media (max-width: 540px) {
+  #dataset .data-scope {
+    margin-top: 0;
+  }
+  #dataset .data-scope [role='group'] {
+    width: 100%;
+  }
+  #dataset .data-scope button {
+    flex: auto;
+  }
+}
+
+.org-row {
+  display:flex;width:100%;justify-content:space-between;align-items:center;text-align:left;
+  padding:9px 2px;gap:12px;color:#eee;border-top:1px solid #252525;
+}
+.org-row small {display:block;color:#aaa;margin-top:3px;font-size:11px}
+.org-row b{font:12px var(--mono);color:#bbb}
+.org-row:hover{background:#1d1d1d}
+#inspector .organizations {margin:16px 0;padding-top:15px}
+#inspector .organizations p {font-size:12px}
+#inspector .organizations .org-help {font-size:11px;color:#999}
+#inspector .organizations .action{font-size:12px;padding:8px}
+.org-meta {display:flex;flex-wrap:wrap;gap:8px;margin-top:15px;font:11px var(--mono)}
+.org-meta span{background:#1e1e1e;border-radius:4px;padding:6px}
+#org-results{max-height:48dvh;overflow:auto;scrollbar-width:thin}
+.org-search{width:100%;margin-top:20px}
+#org-tools {display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-top:20px}
+#org-tools button {color:#eee;background:#151515;border-radius:7px;display:flex;gap:8px;align-items:center;padding:10px 14px;border:1px solid #383838;font-size:13px}
+#org-tools button:hover{border-color:#888}
+#org-tools span{font-size:12px;color:#aaa}
+#org-tools #download-orgs{margin-left:auto}
+#dataset .org-column {text-align:left;font:13px 'Space Grotesk',sans-serif;overflow-wrap:anywhere}
+#dataset #reports {padding:0}
+#reports summary{padding:14px 16px;font-weight:500}
+#reports summary span{font-weight:400;font-size:12px;margin-left:14px;color:#bbb}
+#reports summary:hover{background:#151515}
+#reports .reference{padding:0 16px 18px}
+#report-count{padding:18px 0 10px}
+#dataset #reports .table-scroll{max-height:44dvh}
+#dataset #reports td{font-size:13px}
+#dataset #reports table th:nth-child(4){width:6%}
+#dataset #reports table td:is(:nth-child(4),:nth-child(5),:nth-child(6)){font:12px var(--mono);white-space:nowrap}
+#dataset .reference :is(td,th):last-child{white-space:normal}
+.disclosure h3{font-size:20px;letter-spacing:-.5px;margin:8px 0 16px}
+.disclosure .split b,.disclosure .split a{text-align:right}
+.disclosure .reviewed{color:#999;font:11px var(--mono)}
+.volume-note{background:#191919;border:1px solid #333;border-radius:9px;padding:16px;margin:18px 0}
+.volume-note .track{background:#393939}
+.volume-note p{font-size:12px;margin:14px 0 0}
+@media(max-width:820px){
+#org-tools{gap:8px}
+#org-tools span{width:100%;order:3}
+#org-tools #download-orgs{margin-left:0}
+#reports summary span{display:block;margin:6px 0 0;font-size:11px;line-height:1.6}
+#reports .filters>*{grid-column:1/-1}
+#reports .reference{padding-inline:8px}
+}
+
